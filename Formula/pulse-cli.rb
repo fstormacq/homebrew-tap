@@ -2,9 +2,9 @@
 class PulseCli < Formula
   desc "Temperatures and fan control for Apple silicon Macs, from the command-line"
   homepage "https://github.com/fstormacq/pulse"
-  url "https://github.com/fstormacq/pulse/releases/download/v1.2.0/pulse-cli-1.2.0-arm64.tar.gz"
-  version "1.2.0"
-  sha256 "f9f47d7927ec8c757475c7d1416651044a6c8043ec4531323e99997bc61e8e9b"
+  url "https://github.com/fstormacq/pulse/releases/download/v1.3.0/pulse-cli-1.3.0-arm64.tar.gz"
+  version "1.3.0"
+  sha256 "12ff73e9d16041055bd0c9df9f6882ee20757412fb0b8c41ba3f77385a46664b"
   license "MIT"
 
   livecheck do
