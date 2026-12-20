@@ -2,9 +2,9 @@
 class PulseCli < Formula
   desc "Temperatures and fan control for Apple silicon Macs, from the command-line"
   homepage "https://github.com/fstormacq/pulse"
-  url "https://github.com/fstormacq/pulse/releases/download/v1.3.0/pulse-cli-1.3.0-arm64.tar.gz"
-  version "1.3.0"
-  sha256 "12ff73e9d16041055bd0c9df9f6882ee20757412fb0b8c41ba3f77385a46664b"
+  url "https://github.com/fstormacq/pulse/releases/download/v2.0.0/pulse-cli-2.0.0-arm64.tar.gz"
+  version "2.0.0"
+  sha256 "e0e0d92060bd5853ebb67b482065d2b0b3282e172cd8900d17ead859412e3e9c"
   license "MIT"
 
   livecheck do
@@ -23,7 +23,7 @@ class PulseCli < Formula
   def caveats
     <<~EOS
       Install the fan control service once:
-        sudo pulse daemon install
+        sudo pulse service install
       After `brew upgrade fstormacq/tap/pulse-cli`, the next pulse command updates the service
       (it asks for your password).
 
